@@ -30,7 +30,7 @@ export function Nav({ cartCount = 0 }: NavProps) {
   const [selectedZone, setSelectedZone] = useState(activeServiceZones[0]);
   const [isZoneModalOpen, setIsZoneModalOpen] = useState(false);
   const [showPortalMenu, setShowPortalMenu] = useState(false);
-  const [liveCartCount, setLiveCartCount] = useState(cartCount);
+  const [liveCartCount, setLiveCartCount] = useState(0);
 
   useEffect(() => {
     setLiveCartCount(readCartCount(readCart()));
