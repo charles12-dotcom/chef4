@@ -1,0 +1,41 @@
+{
+  "name": "CHEF4 — Global Restaurant & On-Demand Delivery",
+  "short_name": "CHEF4",
+  "description": "Premium international restaurant discovery, food ordering, and on-demand delivery ecosystem.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9F0",
+  "theme_color": "#293D32",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "shopping", "lifestyle", "delivery"],
+  "shortcuts": [
+    {
+      "name": "Explore Kitchens",
+      "url": "/search",
+      "description": "Discover verified chefs, restaurants, and groceries"
+    },
+    {
+      "name": "Your Orders",
+      "url": "/orders",
+      "description": "View live orders, handoff PINs, and receipts"
+    },
+    {
+      "name": "Merchant Kitchen",
+      "url": "/merchant",
+      "description": "Open merchant kitchen display and checklist"
+    },
+    {
+      "name": "Courier Partner",
+      "url": "/courier",
+      "description": "Launch courier dispatch console"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#FFF9F0"/>
+  <path d="M200 150 Q400 50 600 150 T200 150 Z" fill="#293D32" opacity="0.1"/>
+  <circle cx="400" cy="300" r="80" fill="#E86F45" opacity="0.15"/>
+  <text x="400" y="450" font-family="system-ui, sans-serif" font-size="16" fill="#5C5C57" text-anchor="middle">Merchant placeholder</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#293D32"/>
+  <circle cx="256" cy="256" r="176" fill="#E86F45" fill-opacity="0.16"/>
+  <path d="M256 122c38 42 74 86 74 136 0 46-33 84-74 84s-74-38-74-84c0-50 36-94 74-136z" fill="#E86F45"/>
+  <path d="M256 194c19 23 36 46 36 72 0 24-16 44-36 44s-36-20-36-44c0-26 17-49 36-72z" fill="#FFF9F0"/>
+  <text x="256" y="424" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="76" letter-spacing="4" fill="#FFF9F0">CHEF4</text>
+</svg>

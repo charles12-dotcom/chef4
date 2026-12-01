@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "CHEF4",
+    "slug": "chef4-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF9F0"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.chef4.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "CHEF4 uses your location to discover verified restaurants and estimate precise delivery arrival times."
+      }
+    },
+    "android": {
+      "package": "com.chef4.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#293D32"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "CHEF4 uses your location to show available merchants in your service zone."
+        }
+      ]
+    ]
+  }
+}

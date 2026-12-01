@@ -1,0 +1,28 @@
+# *
+User-agent: *
+Allow: /
+
+# *
+User-agent: *
+Disallow: /api/
+Disallow: /auth/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /dashboard
+Disallow: /merchant/
+Disallow: /courier
+Disallow: /admin
+Disallow: /profile
+Disallow: /orders
+Disallow: /favourites
+Disallow: /plus
+Disallow: /support
+Disallow: /dispute
+Disallow: /track
+Disallow: /onboarding
+
+# Host
+Host: http://localhost:3000
+
+# Sitemaps
+Sitemap: http://localhost:3000/sitemap.xml
